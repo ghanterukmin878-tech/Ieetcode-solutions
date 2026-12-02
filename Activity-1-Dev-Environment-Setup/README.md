@@ -24,3 +24,6 @@ The program successfully displays:
 
 - `hello.c` – C source code
 - `Hello-World-Output.png.jpeg` – Successful output screenshot
+## Problem Faced and Solution
+
+I initially faced difficulty configuring the GCC compiler path in Windows. I resolved it by installing GCC through MSYS2 and adding its UCRT64 bin folder to the system PATH. After this, I successfully compiled and executed my C program.
